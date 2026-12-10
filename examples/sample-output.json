@@ -1,0 +1,31 @@
+{
+  "capturedAt": "2026-12-10T15:08:31.927Z",
+  "mcp": {
+    "serverInfo": {
+      "name": "pluck-mcp",
+      "version": "1.5.0"
+    },
+    "toolCount": 23
+  },
+  "scoreHook": {
+    "hook": "Stop buying brown matcha",
+    "score": 1.99,
+    "verdict": "strong",
+    "engine": "gemini-decision-1",
+    "latencyMs": 344
+  },
+  "domainIntel": {
+    "domain": "plucklive.com",
+    "hasSpf": false,
+    "hasDmarc": false,
+    "securityScore": 50,
+    "latencyMs": 126
+  },
+  "x402": {
+    "httpStatus": 402,
+    "scheme": "exact",
+    "network": "eip155:8453",
+    "amount": "10000",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  }
+}
