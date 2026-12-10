@@ -1,0 +1,8 @@
+{
+  "name": "pluck-agent-starter",
+  "version": "1.0.0",
+  "description": "Runnable starter for Pluck's MCP server and x402 pay-per-call ecommerce APIs",
+  "type": "module",
+  "scripts": { "demo": "node demo.mjs" },
+  "license": "MIT"
+}
