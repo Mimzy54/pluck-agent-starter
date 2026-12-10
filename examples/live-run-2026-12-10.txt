@@ -1,0 +1,41 @@
+== 1. MCP handshake ==
+{
+  "name": "pluck-mcp",
+  "version": "1.5.0"
+}
+
+== 2. MCP tools/list ==
+23 tools: extract_url_markdown, detect_store_tech_stack, classify_buyer_intent, audit_seo_geo_meta, verify_email, inspect_domain_intel, inspect_github_repo, extract_reddit_thread, extract_shopify_product, check_tiktok_compliance, score_tiktok_hook, generate_tiktok_script, generate_objection_replies, audit_product_url, ask_product_host, batch_verify_emails, batch_extract_urls, full_store_audit, tiktok_campaign_pack, enrich_company, batch_enrich_companies, scan_store_compliance, list_live_drops
+
+== 3. TikTok hook scorer (free preview) ==
+hook: "Stop buying brown matcha"
+{
+  "score": 1.99,
+  "verdict": "strong",
+  "probabilities": {
+    "0": 0.05340212394201186,
+    "1": 0.19458010821488197,
+    "2": 0.45870134559579206,
+    "3": 0.2933164222473141
+  },
+  "engine": "gemini-decision-1",
+  "latencyMs": 344
+}
+
+== 4. Domain intel (free preview) ==
+{
+  "domain": "plucklive.com",
+  "hasSpf": false,
+  "hasDmarc": false,
+  "securityScore": 50,
+  "latencyMs": 126
+}
+
+== 5. x402 paid endpoint challenge (no payment made) ==
+HTTP 402 (402 = payment required, as designed)
+{
+  "scheme": "exact",
+  "network": "eip155:8453",
+  "amount": "10000",
+  "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+}
